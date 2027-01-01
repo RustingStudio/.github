@@ -2,29 +2,27 @@
   <img src="https://raw.githubusercontent.com/RustingStudio/.github/main/assets/banner.png" alt="RustingStudio — Engines, intelligence, and graphics" width="100%">
 </p>
 
-We explore how **Rust and GPU computing** can reshape game engines, machine learning, LLM inference, and real-time graphics. RustingStudio is home to independent projects built around that curiosity.
+RustingStudio builds **Rust** tools for machine learning, game development, and the Linux desktop.
 
-### Find your starting point
+We trained our Spark language models from scratch on a single RTX 3060 using RustingBrain. [View models on Hugging Face](https://huggingface.co/rusting-studio).
+
+### Featured projects
 
 | Project | What it does | Start here |
 | :--- | :--- | :--- |
-| [**RustingStrata**](https://github.com/RustingStudio/RustingStrata) | A pure-Rust inference engine for Qwen GGUF models (35B, 80B MoE and more) on consumer GPUs. CUDA and Vulkan, experts that do not fit in VRAM run on the CPU, MTP speculative decoding, OpenAI- and Anthropic-compatible server. Up to ~1.7x llama.cpp decode on a 12 GB RTX 3060. | [Quick start](https://github.com/RustingStudio/RustingStrata#build) · [Benchmarks](https://github.com/RustingStudio/RustingStrata#numbers) · [Releases](https://github.com/RustingStudio/RustingStrata/releases) |
+| [**RustingStrata**](https://github.com/RustingStudio/RustingStrata) | Runs GGUF language models locally, sharing work between the CPU and GPU when the model exceeds GPU memory. | [Quick start](https://github.com/RustingStudio/RustingStrata#quick-start) · [Benchmarks](https://github.com/RustingStudio/RustingStrata#numbers) |
 | [**RustingEngine**](https://github.com/RustingStudio/RustingEngine) | A Rust game engine with Vulkan rendering, an editor, and hybrid CPU/GPU physics. | [Getting started](https://github.com/RustingStudio/RustingEngine/blob/main/docs/getting-started.md) · [Releases](https://github.com/RustingStudio/RustingEngine/releases) |
 | [**RustingBrain**](https://github.com/RustingStudio/RustingBrain) | A deep-learning library in Rust, from small neural networks to transformer models, with CPU and GPU backends. | [Installation & examples](https://github.com/RustingStudio/RustingBrain#install) · [Tutorials](https://github.com/RustingStudio/RustingBrain/blob/main/tutorials/README.md) |
-| [**RustingShader**](https://github.com/RustingStudio/RustingShader) | A cinematic Iris shader pack for Minecraft, featuring volumetric skies, reflective water, and a black hole in the End. Built in GLSL. | [Installation](https://github.com/RustingStudio/RustingShader#installation) · [Downloads](https://github.com/RustingStudio/RustingShader/releases) |
+| [**RustingAssistant**](https://github.com/RustingStudio/RustingAssistant) | A local voice assistant for Linux. Open apps, switch workspaces, and control media by voice. | [First run](https://github.com/RustingStudio/RustingAssistant#first-run) · [Desktop support](https://github.com/RustingStudio/RustingAssistant#desktop-support) |
 
-### A glimpse of RustingShader
+### RustingAssistant on Hyprland
 
-[![A gravitationally lensed black hole in Minecraft's End, rendered by RustingShader](https://raw.githubusercontent.com/RustingStudio/RustingShader/main/docs/images/end.png)](https://github.com/RustingStudio/RustingShader)
+[![Voker’s monochrome eye surrounded by system metrics and media controls on Hyprland](https://raw.githubusercontent.com/RustingStudio/RustingAssistant/main/docs/hyprland.png)](https://github.com/RustingStudio/RustingAssistant)
 
-*The End, through RustingShader. Explore each project's README for screenshots, examples, requirements, and its current status.*
+Say **“Voker”** to bring up the assistant behind your windows. The eye responds to your voice while the rings around it show system activity.
 
-### Build with us
+### Contributing
 
-Bug reports, documentation fixes, reproducible benchmarks, and focused contributions are welcome. You can help by trying a quick start, reporting a confusing step, or sharing a small example.
+We welcome bug reports, documentation fixes, and reproducible benchmarks. Open an issue in the relevant repository or follow its contribution guide. If the project has no guide, see our [shared guidelines](https://github.com/RustingStudio/.github/blob/main/CONTRIBUTING.md).
 
-- **Found a bug or have an idea?** Open an issue in the relevant project, with enough detail to reproduce the problem or understand the proposal.
-- **Want to contribute?** Read the project's own contribution guide, or our [shared guide](https://github.com/RustingStudio/.github/blob/main/CONTRIBUTING.md) when one isn't provided.
-- **Need help?** See [support](https://github.com/RustingStudio/.github/blob/main/SUPPORT.md) for where to ask.
-
-Projects evolve independently. Check each repository for platform support, release notes, and license terms before using or redistributing it.
+For help, see our [support page](https://github.com/RustingStudio/.github/blob/main/SUPPORT.md). Each repository lists its supported platforms, releases, and license terms.

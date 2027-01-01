@@ -4,9 +4,12 @@ This repository contains the [RustingStudio organization profile](https://github
 
 ## Explore the projects
 
+- [RustingStrata](https://github.com/RustingStudio/RustingStrata) — local inference for GGUF language models across CPU and GPU.
 - [RustingEngine](https://github.com/RustingStudio/RustingEngine) — Rust, Vulkan rendering, and hybrid CPU/GPU physics.
 - [RustingBrain](https://github.com/RustingStudio/RustingBrain) — deep learning in Rust with CPU and GPU backends.
-- [RustingShader](https://github.com/RustingStudio/RustingShader) — cinematic Minecraft graphics with Iris and GLSL.
+- [RustingAssistant](https://github.com/RustingStudio/RustingAssistant) — a local voice assistant for Linux.
+
+Explore our [Spark language models on Hugging Face](https://huggingface.co/rusting-studio).
 
 ## Shared guidance
 
